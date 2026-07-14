@@ -7,10 +7,4 @@ build/
 .idea/
 .vscode/
 pubspec.lock
-android/
-ios/
-web/
-macos/
-linux/
-windows/
 .DS_Store
